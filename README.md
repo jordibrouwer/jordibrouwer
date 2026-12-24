@@ -43,7 +43,7 @@ I'm an enthusiastic hobbyist from Leiden (NL) who loves tinkering with tech. Wit
 ## Find me
 
 - 🌍 Location: Leiden, The Netherlands
-- 🏠 Personal homepage: [jordibrw.nl](https://www.jordibrw.nl)
+- 🏠 Personal homepage: [brewedbits.dev](https://brewedbits.dev)
 - 💻 GitHub: [github.com/jordibrouwer](https://github.com/jordibrouwer)  
 
 Feel free to open an issue or reach out if something here interests you or if you have ideas for collaboration.
